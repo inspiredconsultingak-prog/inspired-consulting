@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solutions — Inspired Consulting</title>
+<meta name="description" content="AI consulting, custom AI development, automation, custom software, and digital services from Inspired Consulting.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --purple-deep: #2D0A5E;
+  --purple-mid: #4B0E9E;
+  --purple-soft: #3D1278;
+  --gold: #C9A84C;
+  --gold-light: #E8C97A;
+  --gold-dim: rgba(201,168,76,0.12);
+  --white: #FFFFFF;
+  --off-white: #FAF8F4;
+  --off-white2: #F4F1EC;
+  --text-dark: #1A0A35;
+  --text-muted: #8B7BAA;
+  --text-body: #3D2B6B;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Jost', sans-serif; background: var(--off-white); color: var(--text-dark); overflow-x: hidden; }
+
+/* NAV */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 3rem; height: 72px;
+  background: rgba(45,10,94,0.97); backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(201,168,76,0.12);
+}
+.nav-logo { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; }
+.nav-logo-name { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; font-weight: 600; color: var(--white); letter-spacing: 0.04em; line-height: 1.1; }
+.nav-logo-tag { font-size: 0.6rem; font-weight: 300; color: var(--gold); letter-spacing: 0.18em; text-transform: uppercase; }
+.nav-links { display: flex; align-items: center; gap: 2.2rem; list-style: none; }
+.nav-links a { color: rgba(255,255,255,0.82); text-decoration: none; font-size: 0.82rem; font-weight: 400; letter-spacing: 0.06em; transition: color 0.2s; }
+.nav-links a:hover, .nav-links a.active { color: var(--gold-light); }
+.nav-cta a {
+  background: transparent; border: 1px solid var(--gold); color: var(--gold) !important;
+  padding: 0.5rem 1.3rem; border-radius: 2px; font-size: 0.78rem !important;
+  letter-spacing: 0.1em !important; font-weight: 500 !important; transition: background 0.2s, color 0.2s !important;
+}
+.nav-cta a:hover { background: var(--gold); color: var(--purple-deep) !important; }
+
+/* PAGE HERO */
+.page-hero {
+  background: linear-gradient(155deg, #1A0640 0%, #2D0A5E 50%, #3D1278 100%);
+  padding: 10rem 3rem 5rem;
+  position: relative; overflow: hidden;
+}
+.page-hero::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(201,168,76,0.3), transparent); }
+.page-hero-inner { max-width: 1100px; margin: 0 auto; }
+.page-eyebrow { font-size: 0.62rem; letter-spacing: 0.22em; color: var(--gold); text-transform: uppercase; margin-bottom: 1.2rem; display: flex; align-items: center; gap: 0.5rem; }
+.page-eyebrow::before { content: ''; display: block; width: 20px; height: 1px; background: var(--gold); }
+.page-headline { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.5rem, 5vw, 3.8rem); font-weight: 300; color: var(--white); line-height: 1.1; margin-bottom: 1.2rem; }
+.page-subhead { font-size: 1rem; color: rgba(255,255,255,0.65); line-height: 1.8; max-width: 580px; }
+
+/* SHARED */
+.section { padding: 5rem 3rem; }
+.section-inner { max-width: 1100px; margin: 0 auto; }
+.section-eyebrow { font-size: 0.62rem; letter-spacing: 0.22em; color: var(--gold); text-transform: uppercase; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem; }
+.section-eyebrow::before { content: ''; display: block; width: 20px; height: 1px; background: var(--gold); }
+.section-headline { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.8rem, 3vw, 2.6rem); font-weight: 400; color: var(--text-dark); line-height: 1.2; margin-bottom: 1rem; }
+
+/* STICKY NAV (anchor links) */
+.solutions-subnav {
+  background: var(--white);
+  border-bottom: 1px solid rgba(201,168,76,0.12);
+  position: sticky; top: 72px; z-index: 50;
+  padding: 0 3rem;
+}
+.solutions-subnav-inner { max-width: 1100px; margin: 0 auto; display: flex; gap: 2rem; overflow-x: auto; }
+.solutions-subnav a {
+  color: var(--text-muted); text-decoration: none; font-size: 0.78rem; letter-spacing: 0.08em;
+  padding: 1.1rem 0; border-bottom: 2px solid transparent; white-space: nowrap;
+  transition: color 0.2s, border-color 0.2s;
+}
+.solutions-subnav a:hover { color: var(--purple-mid); border-color: var(--gold); }
+
+/* SERVICE BLOCKS */
+.service-block { padding: 5rem 3rem; border-bottom: 1px solid rgba(201,168,76,0.1); }
+.service-block:nth-child(even) { background: var(--white); }
+.service-block:nth-child(odd) { background: var(--off-white2); }
+.service-block-inner { max-width: 1100px; margin: 0 auto; }
+.service-header { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; margin-bottom: 3rem; }
+.service-num { font-family: 'Cormorant Garamond', serif; font-size: 0.75rem; color: var(--gold); letter-spacing: 0.18em; margin-bottom: 0.8rem; }
+.service-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.8rem, 3vw, 2.5rem); font-weight: 400; color: var(--text-dark); line-height: 1.2; margin-bottom: 1rem; }
+.service-lead { font-size: 0.95rem; color: var(--text-body); line-height: 1.8; }
+.service-tagline { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; font-style: italic; color: var(--text-muted); padding-top: 0.5rem; }
+.service-services-label { font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 1rem; }
+.service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.service-item {
+  background: var(--white);
+  border: 1px solid rgba(201,168,76,0.12);
+  border-radius: 2px; padding: 1.3rem 1.5rem;
+  display: flex; align-items: flex-start; gap: 0.8rem;
+}
+.service-block:nth-child(even) .service-item { background: var(--off-white); }
+.service-item-dot { width: 5px; height: 5px; background: var(--gold); border-radius: 50%; flex-shrink: 0; margin-top: 0.45rem; }
+.service-item-text { font-size: 0.85rem; color: var(--text-body); line-height: 1.5; }
+
+/* DIGITAL SERVICES */
+.digital-section { padding: 5rem 3rem; background: linear-gradient(165deg, #2D0A5E 0%, #200850 100%); }
+.digital-inner { max-width: 1100px; margin: 0 auto; }
+.digital-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 2.5rem; }
+.digital-card { background: rgba(255,255,255,0.05); border: 1px solid rgba(201,168,76,0.18); border-radius: 3px; padding: 2.5rem; }
+.digital-num { font-family: 'Cormorant Garamond', serif; font-size: 0.75rem; color: var(--gold); letter-spacing: 0.15em; margin-bottom: 0.8rem; }
+.digital-title { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 400; color: var(--white); margin-bottom: 0.8rem; }
+.digital-desc { font-size: 0.88rem; color: rgba(255,255,255,0.6); line-height: 1.75; }
+
+/* CTA STRIP */
+.cta-strip { background: var(--off-white); padding: 5rem 3rem; text-align: center; }
+.cta-strip h2 { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-weight: 400; color: var(--text-dark); margin-bottom: 1rem; }
+.cta-strip p { font-size: 0.9rem; color: var(--text-body); line-height: 1.8; max-width: 500px; margin: 0 auto 2rem; }
+.cta-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+.btn-primary { background: var(--purple-deep); color: var(--white); padding: 0.9rem 2.2rem; text-decoration: none; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; border-radius: 2px; transition: background 0.2s; display: inline-block; }
+.btn-primary:hover { background: var(--purple-mid); }
+.btn-ghost { background: transparent; color: var(--text-dark); padding: 0.9rem 2.2rem; text-decoration: none; font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; border-radius: 2px; border: 1px solid rgba(45,10,94,0.25); transition: border-color 0.2s; display: inline-block; }
+.btn-ghost:hover { border-color: var(--purple-deep); }
+
+/* FOOTER */
+footer { background: #120530; padding: 2.5rem 3rem; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid rgba(201,168,76,0.1); }
+.footer-name { font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: rgba(255,255,255,0.7); }
+.footer-copy { font-size: 0.72rem; color: rgba(255,255,255,0.3); }
+.footer-tagline { font-size: 0.72rem; color: rgba(255,255,255,0.3); font-style: italic; }
+
+/* FADE */
+.fade-up { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.fade-up.visible { opacity: 1; transform: translateY(0); }
+
+@media (max-width: 900px) {
+  nav { padding: 0 1.5rem; }
+  .nav-links { gap: 1.2rem; }
+  .page-hero, .section, .service-block { padding-left: 1.5rem; padding-right: 1.5rem; }
+  .service-header { grid-template-columns: 1fr; gap: 1.5rem; }
+  .service-grid { grid-template-columns: 1fr; }
+  .digital-grid { grid-template-columns: 1fr; }
+  footer { flex-direction: column; gap: 1rem; text-align: center; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="-70 -70 140 140" height="38" width="38">
+      <circle cx="0" cy="0" r="58" fill="none" stroke="#C9A84C" stroke-width="3"/>
+      <circle cx="0" cy="0" r="47" fill="none" stroke="#C9A84C" stroke-width="1.4" opacity="0.5"/>
+      <ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="3"/>
+      <ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="3" transform="rotate(60)"/>
+      <ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="3" transform="rotate(120)"/>
+      <ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="3" transform="rotate(180)"/>
+      <ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="3" transform="rotate(240)"/>
+      <ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="3" transform="rotate(300)"/>
+      <circle cx="0" cy="0" r="5" fill="#C9A84C"/>
+      <circle cx="0" cy="-51" r="2.5" fill="#C9A84C"/><circle cx="0" cy="-51" r="2.5" fill="#C9A84C" transform="rotate(60)"/>
+      <circle cx="0" cy="-51" r="2.5" fill="#C9A84C" transform="rotate(120)"/><circle cx="0" cy="-51" r="2.5" fill="#C9A84C" transform="rotate(180)"/>
+      <circle cx="0" cy="-51" r="2.5" fill="#C9A84C" transform="rotate(240)"/><circle cx="0" cy="-51" r="2.5" fill="#C9A84C" transform="rotate(300)"/>
+      <circle cx="0" cy="-37" r="2" fill="#C9A84C" transform="rotate(30)"/><circle cx="0" cy="-37" r="2" fill="#C9A84C" transform="rotate(90)"/>
+      <circle cx="0" cy="-37" r="2" fill="#C9A84C" transform="rotate(150)"/><circle cx="0" cy="-37" r="2" fill="#C9A84C" transform="rotate(210)"/>
+      <circle cx="0" cy="-37" r="2" fill="#C9A84C" transform="rotate(270)"/><circle cx="0" cy="-37" r="2" fill="#C9A84C" transform="rotate(330)"/>
+    </svg>
+    <div>
+      <div class="nav-logo-name">Inspired Consulting</div>
+      <div class="nav-logo-tag">From inspiration to achievement</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="solutions.html" class="active">Solutions</a></li>
+    <li><a href="our-work.html">Our Work</a></li>
+    <li><a href="about.html">About</a></li>
+    <li class="nav-cta"><a href="index.html#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-eyebrow">What We Do</div>
+    <h1 class="page-headline">Solutions built around<br>the way you work.</h1>
+    <p class="page-subhead">From AI strategy to custom-built technology, we develop practical solutions that help businesses operate more efficiently and move forward with confidence.</p>
+  </div>
+</div>
+
+<!-- STICKY SUB-NAV -->
+<div class="solutions-subnav">
+  <div class="solutions-subnav-inner">
+    <a href="#ai-consulting">AI Consulting & Strategy</a>
+    <a href="#custom-ai">Custom AI Development</a>
+    <a href="#automation">Automation & Integration</a>
+    <a href="#custom-dev">Custom Software</a>
+    <a href="#digital">Digital Services</a>
+  </div>
+</div>
+
+<!-- 01 AI CONSULTING -->
+<div class="service-block" id="ai-consulting">
+  <div class="service-block-inner">
+    <div class="service-header fade-up">
+      <div>
+        <div class="service-num">01</div>
+        <h2 class="service-title">AI Consulting &amp; Strategy</h2>
+        <p class="service-lead">Understand where AI fits into your business and how to use it effectively. We help organizations identify opportunities, evaluate technology, and develop practical strategies for incorporating AI into their operations.</p>
+      </div>
+      <div>
+        <p class="service-tagline">"We don't just tell you AI is the answer. We help you understand where it's the right one."</p>
+      </div>
+    </div>
+    <div class="service-services-label fade-up">Services include</div>
+    <div class="service-grid fade-up">
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">AI readiness assessments</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">Business process &amp; workflow audits</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">AI opportunity identification</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">Technology &amp; platform recommendations</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">AI implementation roadmaps</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">AI adoption &amp; integration planning</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- 02 CUSTOM AI -->
+<div class="service-block" id="custom-ai">
+  <div class="service-block-inner">
+    <div class="service-header fade-up">
+      <div>
+        <div class="service-num">02</div>
+        <h2 class="service-title">Custom AI Development</h2>
+        <p class="service-lead">Purpose-built AI solutions designed around the way your business operates. We develop intelligent tools that help businesses organize information, streamline processes, and accomplish tasks more efficiently.</p>
+      </div>
+      <div>
+        <p class="service-tagline">"Off-the-shelf AI is built for everyone. We build for you."</p>
+      </div>
+    </div>
+    <div class="service-services-label fade-up">Services include</div>
+    <div class="service-grid fade-up">
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">Custom AI agents &amp; assistants</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">Custom GPT development</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">Internal knowledge assistants</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">AI-powered document processing</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">Business-specific AI tools</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">Intelligent applications &amp; systems</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">AI integrations with existing software</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- 03 AUTOMATION -->
+<div class="service-block" id="automation">
+  <div class="service-block-inner">
+    <div class="service-header fade-up">
+      <div>
+        <div class="service-num">03</div>
+        <h2 class="service-title">Automation &amp; Integration</h2>
+        <p class="service-lead">Connect your systems. Eliminate repetitive work. Give your team time back. We design automated workflows that connect the tools you already use and simplify the processes that keep your business running.</p>
+      </div>
+      <div>
+        <p class="service-tagline">"The best automation is the kind you stop thinking about — because it just works."</p>
+      </div>
+    </div>
+    <div class="service-services-label fade-up">Services include</div>
+    <div class="service-grid fade-up">
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">Custom workflow automation</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">CRM integrations &amp; automation</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">Automated client onboarding</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">Email &amp; communication workflows</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">Multi-platform integrations</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">Data processing &amp; reporting</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">Administrative process automation</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- 04 CUSTOM SOFTWARE -->
+<div class="service-block" id="custom-dev">
+  <div class="service-block-inner">
+    <div class="service-header fade-up">
+      <div>
+        <div class="service-num">04</div>
+        <h2 class="service-title">Custom Software &amp; Business Systems</h2>
+        <p class="service-lead">When existing software doesn't meet your needs, we build something that does. We design and develop custom applications, internal tools, and integrated business systems tailored to your organization.</p>
+      </div>
+      <div>
+        <p class="service-tagline">"Your business is unique. The software that runs it should be too."</p>
+      </div>
+    </div>
+    <div class="service-services-label fade-up">Services include</div>
+    <div class="service-grid fade-up">
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">Custom application development</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">Business management software</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">Client portals &amp; self-service tools</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">Custom dashboards &amp; reporting</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">Internal business applications</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">Database &amp; API integrations</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">AI-powered business systems</div></div>
+      <div class="service-item"><div class="service-item-dot"></div><div class="service-item-text">Purpose-built software solutions</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- DIGITAL SERVICES -->
+<div class="digital-section" id="digital">
+  <div class="digital-inner">
+    <div class="page-eyebrow" style="color:var(--gold)">Additional Services</div>
+    <h2 style="font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:400;color:var(--white);margin-bottom:0.8rem;" class="fade-up">More ways to bring your vision to life.</h2>
+    <p style="font-size:0.95rem;color:rgba(255,255,255,0.65);line-height:1.8;max-width:580px;margin-bottom:0;" class="fade-up">Beyond AI and business technology, we also offer digital development and creative services to help businesses establish and strengthen their online presence.</p>
+    <div class="digital-grid">
+      <div class="digital-card fade-up">
+        <div class="digital-num">01</div>
+        <h3 class="digital-title">Website Design &amp; Development</h3>
+        <p class="digital-desc">Custom websites designed to communicate your brand, engage your audience, and support your business goals.</p>
+      </div>
+      <div class="digital-card fade-up">
+        <div class="digital-num">02</div>
+        <h3 class="digital-title">Brand Identity &amp; Logo Design</h3>
+        <p class="digital-desc">Thoughtful branding and visual identity that help businesses establish a consistent and recognizable presence.</p>
+      </div>
+      <div class="digital-card fade-up">
+        <div class="digital-num">03</div>
+        <h3 class="digital-title">Digital Strategy &amp; Optimization</h3>
+        <p class="digital-desc">Improve your digital presence through strategic design, functionality, and ongoing optimization.</p>
+      </div>
+    </div>
+    <p style="margin-top:2rem;font-size:0.85rem;color:rgba(255,255,255,0.4);font-style:italic;" class="fade-up">These services can be offered independently or incorporated into larger business and technology projects.</p>
+  </div>
+</div>
+
+<!-- CTA STRIP -->
+<div class="cta-strip">
+  <h2 class="fade-up">Ready to explore what's possible?</h2>
+  <p class="fade-up">You don't need a fully formed plan to get started. Tell us about your business and what you're looking to improve.</p>
+  <div class="cta-btns fade-up">
+    <a href="index.html#contact" class="btn-primary">Get in Touch</a>
+    <a href="about.html" class="btn-ghost">Learn About Us</a>
+  </div>
+</div>
+
+<footer>
+  <div style="display:flex;align-items:center;gap:0.6rem;">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="-70 -70 140 140" height="26" width="26"><circle cx="0" cy="0" r="58" fill="none" stroke="#C9A84C" stroke-width="3" opacity="0.6"/><ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="2.5" opacity="0.6"/><ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="2.5" opacity="0.6" transform="rotate(60)"/><ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="2.5" opacity="0.6" transform="rotate(120)"/><ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="2.5" opacity="0.6" transform="rotate(180)"/><ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="2.5" opacity="0.6" transform="rotate(240)"/><ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="2.5" opacity="0.6" transform="rotate(300)"/><circle cx="0" cy="0" r="4" fill="#C9A84C" opacity="0.6"/></svg>
+    <span class="footer-name">Inspired Consulting</span>
+  </div>
+  <span class="footer-tagline">From inspiration to achievement.</span>
+  <span class="footer-copy">&copy; 2025 Inspired Consulting. All rights reserved.</span>
+</footer>
+
+<script>
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>

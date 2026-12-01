@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Work — Inspired Consulting</title>
+<meta name="description" content="Case studies and examples of AI, automation, and technology work by Inspired Consulting.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --purple-deep: #2D0A5E; --purple-mid: #4B0E9E;
+  --gold: #C9A84C; --gold-light: #E8C97A;
+  --white: #FFFFFF; --off-white: #FAF8F4; --off-white2: #F4F1EC;
+  --text-dark: #1A0A35; --text-muted: #8B7BAA; --text-body: #3D2B6B;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Jost', sans-serif; background: var(--off-white); color: var(--text-dark); overflow-x: hidden; }
+
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 3rem; height: 72px;
+  background: rgba(45,10,94,0.97); backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(201,168,76,0.12);
+}
+.nav-logo { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; }
+.nav-logo-name { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; font-weight: 600; color: var(--white); letter-spacing: 0.04em; }
+.nav-logo-tag { font-size: 0.6rem; font-weight: 300; color: var(--gold); letter-spacing: 0.18em; text-transform: uppercase; }
+.nav-links { display: flex; align-items: center; gap: 2.2rem; list-style: none; }
+.nav-links a { color: rgba(255,255,255,0.82); text-decoration: none; font-size: 0.82rem; letter-spacing: 0.06em; transition: color 0.2s; }
+.nav-links a:hover, .nav-links a.active { color: var(--gold-light); }
+.nav-cta a { background: transparent; border: 1px solid var(--gold); color: var(--gold) !important; padding: 0.5rem 1.3rem; border-radius: 2px; font-size: 0.78rem !important; letter-spacing: 0.1em !important; transition: background 0.2s, color 0.2s !important; }
+.nav-cta a:hover { background: var(--gold); color: var(--purple-deep) !important; }
+
+.page-hero {
+  min-height: 100vh; display: flex; align-items: center;
+  background: linear-gradient(155deg, #1A0640 0%, #2D0A5E 50%, #3D1278 100%);
+  padding: 10rem 3rem 6rem; position: relative; overflow: hidden;
+  text-align: center;
+}
+.page-hero::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(201,168,76,0.3), transparent); }
+.hero-inner { max-width: 700px; margin: 0 auto; }
+.page-eyebrow { font-size: 0.62rem; letter-spacing: 0.22em; color: var(--gold); text-transform: uppercase; margin-bottom: 1.5rem; }
+.page-headline { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.8rem, 5vw, 4rem); font-weight: 300; color: var(--white); line-height: 1.1; margin-bottom: 1.5rem; }
+.page-subhead { font-size: 1rem; color: rgba(255,255,255,0.65); line-height: 1.8; margin-bottom: 3rem; }
+
+/* COMING SOON BADGE */
+.coming-badge {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: rgba(201,168,76,0.12); border: 1px solid rgba(201,168,76,0.3);
+  color: var(--gold); padding: 0.5rem 1.2rem; border-radius: 20px;
+  font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase;
+  margin-bottom: 2rem;
+}
+.coming-badge::before { content: ''; width: 6px; height: 6px; background: var(--gold); border-radius: 50%; animation: pulse 1.5s infinite; }
+@keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+
+/* CATEGORIES PREVIEW */
+.categories { padding: 5rem 3rem; background: var(--white); }
+.categories-inner { max-width: 1100px; margin: 0 auto; }
+.cat-label { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 1rem; }
+.cat-headline { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-weight: 400; color: var(--text-dark); margin-bottom: 0.8rem; }
+.cat-subhead { font-size: 0.9rem; color: var(--text-body); line-height: 1.8; max-width: 540px; margin-bottom: 3rem; }
+.cat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+.cat-card {
+  background: var(--off-white);
+  border: 1px solid rgba(201,168,76,0.12); border-radius: 3px;
+  padding: 2.5rem; position: relative; overflow: hidden;
+}
+.cat-card::after {
+  content: 'Coming Soon';
+  position: absolute; top: 1.2rem; right: 1.2rem;
+  font-size: 0.6rem; letter-spacing: 0.15em; text-transform: uppercase;
+  color: var(--text-muted); background: var(--off-white2);
+  padding: 0.3rem 0.7rem; border-radius: 10px;
+  border: 1px solid rgba(201,168,76,0.12);
+}
+.cat-num { font-family: 'Cormorant Garamond', serif; font-size: 0.75rem; color: var(--gold); letter-spacing: 0.15em; margin-bottom: 0.8rem; }
+.cat-title { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 400; color: var(--text-dark); margin-bottom: 0.6rem; }
+.cat-desc { font-size: 0.85rem; color: var(--text-body); line-height: 1.7; }
+
+/* WHAT TO EXPECT */
+.expect { padding: 5rem 3rem; background: var(--off-white2); }
+.expect-inner { max-width: 1100px; margin: 0 auto; }
+.expect-headline { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-weight: 400; color: var(--text-dark); margin-bottom: 2.5rem; }
+.expect-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+.expect-item { border-left: 2px solid rgba(201,168,76,0.25); padding-left: 1.5rem; }
+.expect-item-title { font-weight: 500; font-size: 0.9rem; color: var(--text-dark); margin-bottom: 0.4rem; }
+.expect-item-desc { font-size: 0.84rem; color: var(--text-body); line-height: 1.65; }
+
+/* CTA */
+.cta-band { background: linear-gradient(165deg, #2D0A5E 0%, #200850 100%); padding: 5rem 3rem; text-align: center; }
+.cta-band h2 { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-weight: 300; color: var(--white); margin-bottom: 1rem; }
+.cta-band p { font-size: 0.9rem; color: rgba(255,255,255,0.65); line-height: 1.8; max-width: 480px; margin: 0 auto 2rem; }
+.btn-gold { background: var(--gold); color: var(--purple-deep); padding: 0.9rem 2.2rem; text-decoration: none; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; border-radius: 2px; display: inline-block; transition: background 0.2s; }
+.btn-gold:hover { background: var(--gold-light); }
+
+footer { background: #120530; padding: 2.5rem 3rem; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid rgba(201,168,76,0.1); }
+.footer-name { font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: rgba(255,255,255,0.7); }
+.footer-copy { font-size: 0.72rem; color: rgba(255,255,255,0.3); }
+.footer-tagline { font-size: 0.72rem; color: rgba(255,255,255,0.3); font-style: italic; }
+
+.fade-up { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.fade-up.visible { opacity: 1; transform: translateY(0); }
+
+@media (max-width: 900px) {
+  nav { padding: 0 1.5rem; } .nav-links { gap: 1.2rem; }
+  .page-hero, .categories, .expect, .cta-band { padding-left: 1.5rem; padding-right: 1.5rem; }
+  .cat-grid { grid-template-columns: 1fr; }
+  .expect-grid { grid-template-columns: 1fr; }
+  footer { flex-direction: column; gap: 1rem; text-align: center; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="-70 -70 140 140" height="38" width="38">
+      <circle cx="0" cy="0" r="58" fill="none" stroke="#C9A84C" stroke-width="3"/>
+      <circle cx="0" cy="0" r="47" fill="none" stroke="#C9A84C" stroke-width="1.4" opacity="0.5"/>
+      <ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="3"/>
+      <ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="3" transform="rotate(60)"/>
+      <ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="3" transform="rotate(120)"/>
+      <ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="3" transform="rotate(180)"/>
+      <ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="3" transform="rotate(240)"/>
+      <ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="3" transform="rotate(300)"/>
+      <circle cx="0" cy="0" r="5" fill="#C9A84C"/>
+      <circle cx="0" cy="-51" r="2.5" fill="#C9A84C"/><circle cx="0" cy="-51" r="2.5" fill="#C9A84C" transform="rotate(60)"/>
+      <circle cx="0" cy="-51" r="2.5" fill="#C9A84C" transform="rotate(120)"/><circle cx="0" cy="-51" r="2.5" fill="#C9A84C" transform="rotate(180)"/>
+      <circle cx="0" cy="-51" r="2.5" fill="#C9A84C" transform="rotate(240)"/><circle cx="0" cy="-51" r="2.5" fill="#C9A84C" transform="rotate(300)"/>
+      <circle cx="0" cy="-37" r="2" fill="#C9A84C" transform="rotate(30)"/><circle cx="0" cy="-37" r="2" fill="#C9A84C" transform="rotate(90)"/>
+      <circle cx="0" cy="-37" r="2" fill="#C9A84C" transform="rotate(150)"/><circle cx="0" cy="-37" r="2" fill="#C9A84C" transform="rotate(210)"/>
+      <circle cx="0" cy="-37" r="2" fill="#C9A84C" transform="rotate(270)"/><circle cx="0" cy="-37" r="2" fill="#C9A84C" transform="rotate(330)"/>
+    </svg>
+    <div>
+      <div class="nav-logo-name">Inspired Consulting</div>
+      <div class="nav-logo-tag">From inspiration to achievement</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="solutions.html">Solutions</a></li>
+    <li><a href="our-work.html" class="active">Our Work</a></li>
+    <li><a href="about.html">About</a></li>
+    <li class="nav-cta"><a href="index.html#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="page-hero">
+  <div class="hero-inner">
+    <div class="coming-badge">Portfolio in Progress</div>
+    <h1 class="page-headline">We're just getting started.</h1>
+    <p class="page-subhead">Our client work and case studies are on the way. In the meantime, tell us about your project — we'd love to show you what we can build.</p>
+    <a href="index.html#contact" class="btn-gold">Start a Conversation</a>
+  </div>
+</div>
+
+<!-- CATEGORIES PREVIEW -->
+<div class="categories">
+  <div class="categories-inner">
+    <div class="cat-label">What you'll find here</div>
+    <h2 class="cat-headline fade-up">Work across every area of our practice.</h2>
+    <p class="cat-subhead fade-up">As projects are completed, we'll share the work here — from AI solutions and automation builds to custom applications and digital design.</p>
+    <div class="cat-grid">
+      <div class="cat-card fade-up">
+        <div class="cat-num">01</div>
+        <h3 class="cat-title">AI &amp; Automation Projects</h3>
+        <p class="cat-desc">Custom AI tools, intelligent assistants, workflow automation, and integration projects across industries.</p>
+      </div>
+      <div class="cat-card fade-up">
+        <div class="cat-num">02</div>
+        <h3 class="cat-title">Custom Software Builds</h3>
+        <p class="cat-desc">Purpose-built applications, internal business systems, client portals, and custom dashboards.</p>
+      </div>
+      <div class="cat-card fade-up">
+        <div class="cat-num">03</div>
+        <h3 class="cat-title">Website Design &amp; Development</h3>
+        <p class="cat-desc">Custom websites designed to reflect each client's brand, support their goals, and engage their audience.</p>
+      </div>
+      <div class="cat-card fade-up">
+        <div class="cat-num">04</div>
+        <h3 class="cat-title">Brand Identity &amp; Design</h3>
+        <p class="cat-desc">Logo design, visual identity systems, and brand kits that give businesses a consistent, professional presence.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- WHAT TO EXPECT -->
+<div class="expect">
+  <div class="expect-inner">
+    <h2 class="expect-headline fade-up">What our case studies will show.</h2>
+    <div class="expect-grid">
+      <div class="expect-item fade-up">
+        <div class="expect-item-title">The problem we solved</div>
+        <p class="expect-item-desc">Every project starts with a real challenge. We'll walk through what the client was dealing with and what they needed.</p>
+      </div>
+      <div class="expect-item fade-up">
+        <div class="expect-item-title">How we approached it</div>
+        <p class="expect-item-desc">Our process, the tools and technology we selected, and how we built the solution around the client's specific needs.</p>
+      </div>
+      <div class="expect-item fade-up">
+        <div class="expect-item-title">What it made possible</div>
+        <p class="expect-item-desc">The practical outcomes — time saved, processes improved, capabilities added, and how the business changed as a result.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CTA -->
+<div class="cta-band">
+  <h2 class="fade-up">Want to be one of our first case studies?</h2>
+  <p class="fade-up">We're actively working with clients. If you're ready to explore what AI and technology can do for your business, let's talk.</p>
+  <a href="index.html#contact" class="btn-gold fade-up">Get in Touch</a>
+</div>
+
+<footer>
+  <div style="display:flex;align-items:center;gap:0.6rem;">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="-70 -70 140 140" height="26" width="26"><circle cx="0" cy="0" r="58" fill="none" stroke="#C9A84C" stroke-width="3" opacity="0.6"/><ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="2.5" opacity="0.6"/><ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="2.5" opacity="0.6" transform="rotate(60)"/><ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="2.5" opacity="0.6" transform="rotate(120)"/><ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="2.5" opacity="0.6" transform="rotate(180)"/><ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="2.5" opacity="0.6" transform="rotate(240)"/><ellipse cx="0" cy="-22" rx="9" ry="16" fill="none" stroke="#C9A84C" stroke-width="2.5" opacity="0.6" transform="rotate(300)"/><circle cx="0" cy="0" r="4" fill="#C9A84C" opacity="0.6"/></svg>
+    <span class="footer-name">Inspired Consulting</span>
+  </div>
+  <span class="footer-tagline">From inspiration to achievement.</span>
+  <span class="footer-copy">&copy; 2025 Inspired Consulting. All rights reserved.</span>
+</footer>
+
+<script>
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
