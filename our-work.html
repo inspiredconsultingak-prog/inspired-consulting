@@ -113,21 +113,17 @@ nav {
 .case-title { font-family: 'Cormorant Garamond', serif; font-size: 1.9rem; font-weight: 400; color: var(--text-dark); line-height: 1.25; }
 
 .case-metrics {
-  display: flex; gap: 2rem; flex-wrap: wrap;
+  display: flex; gap: 1.6rem 2.4rem; flex-wrap: wrap;
   padding: 1.2rem 0;
   border-top: 1px solid rgba(201,168,76,0.2);
   border-bottom: 1px solid rgba(201,168,76,0.2);
 }
-.metric-num { font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 300; color: var(--purple-mid); line-height: 1; }
-.metric-label { font-size: 0.78rem; color: var(--text-muted); margin-top: 0.25rem; }
+.metric-num { font-family: 'Cormorant Garamond', serif; font-size: 2.8rem; font-weight: 700; color: var(--purple-mid); line-height: 1; }
+.metric-label { font-size: 0.85rem; font-weight: 500; color: var(--text-muted); margin-top: 0.35rem; }
 
 .case-section-label { font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.35rem; }
 .case-text { font-size: 1rem; color: var(--text-body); line-height: 1.8; }
 
-.case-outcomes-label { font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.4rem; }
-.outcome-list { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
-.outcome-list li { font-size: 1rem; color: var(--text-body); padding-left: 1.2rem; position: relative; line-height: 1.65; }
-.outcome-list li::before { content: '—'; position: absolute; left: 0; color: var(--gold); }
 
 .case-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; padding-top: 0.4rem; }
 .tag { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); background: var(--off-white2); border: 1px solid rgba(201,168,76,0.15); padding: 0.3rem 0.75rem; border-radius: 2px; }
@@ -170,9 +166,9 @@ nav {
 }
 .simple-eyebrow { font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
 .simple-client { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; font-weight: 400; color: var(--text-dark); }
-.simple-metrics { display: flex; gap: 1.8rem; flex-wrap: wrap; }
-.simple-metric-num { font-family: 'Cormorant Garamond', serif; font-size: 1.9rem; color: var(--purple-mid); line-height: 1; }
-.simple-metric-label { font-size: 0.78rem; color: var(--text-muted); margin-top: 0.2rem; }
+.simple-metrics { display: flex; gap: 1.4rem 2.2rem; flex-wrap: wrap; }
+.simple-metric-num { font-family: 'Cormorant Garamond', serif; font-size: 2.5rem; font-weight: 700; color: var(--purple-mid); line-height: 1; }
+.simple-metric-label { font-size: 0.85rem; font-weight: 500; color: var(--text-muted); margin-top: 0.35rem; }
 .simple-title { font-family: 'Cormorant Garamond', serif; font-size: 1.45rem; color: var(--text-dark); }
 .simple-desc { font-size: 1rem; color: var(--text-body); line-height: 1.8; }
 .simple-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
@@ -305,6 +301,10 @@ footer { background: #120530; padding: 2.5rem 3rem; display: flex; align-items: 
             <div class="metric-num">150+</div>
             <div class="metric-label">attendees/session</div>
           </div>
+          <div>
+            <div class="metric-num">Live</div>
+            <div class="metric-label">in Chrome Web Store</div>
+          </div>
         </div>
         <div>
           <div class="case-section-label">The Challenge</div>
@@ -313,15 +313,6 @@ footer { background: #120530; padding: 2.5rem 3rem; display: flex; align-items: 
         <div>
           <div class="case-section-label">What We Built</div>
           <p class="case-text">Robin is a custom Chrome extension (Manifest V3) backed by a curated Google Sheets knowledge base. It surfaces AI-drafted answers to incoming questions in real time during live sessions — ready to review and send in seconds.</p>
-        </div>
-        <div>
-          <div class="case-outcomes-label">Results</div>
-          <ul class="outcome-list">
-            <li>98% of questions answered correctly and sent unedited</li>
-            <li>Average answer time under 2 minutes</li>
-            <li>Live in the Chrome Web Store for private distribution</li>
-            <li>Scaled to 150+ attendee sessions without extra staff</li>
-          </ul>
         </div>
         <div class="case-tags">
           <span class="tag">Chrome Extension</span><span class="tag">Manifest V3</span>
@@ -351,6 +342,10 @@ footer { background: #120530; padding: 2.5rem 3rem; display: flex; align-items: 
             <div class="metric-num">+26%</div>
             <div class="metric-label">YoY applications</div>
           </div>
+          <div>
+            <div class="metric-num">500+</div>
+            <div class="metric-label">emails/day via Outreach Relay</div>
+          </div>
         </div>
         <div>
           <div class="case-section-label">The Challenge</div>
@@ -359,15 +354,6 @@ footer { background: #120530; padding: 2.5rem 3rem; display: flex; align-items: 
         <div>
           <div class="case-section-label">What We Built</div>
           <p class="case-text">A suite of AI Skills covering the full admissions workflow: email voice profiles, outreach drafts, meeting reminders, and daily call prep. Paired with the Outreach Relay — a Sheets-to-Gmail pipeline — plus a full training program, the CRIT framework, and an automated adoption tracking tool.</p>
-        </div>
-        <div>
-          <div class="case-outcomes-label">Results</div>
-          <ul class="outcome-list">
-            <li>17 of 19 reps using AI tools within weeks of launch</li>
-            <li>37% more completed meetings per week after go-live</li>
-            <li>26% year-over-year increase in applications</li>
-            <li>500+ emails/day processed through the Outreach Relay</li>
-          </ul>
         </div>
         <div class="case-tags">
           <span class="tag">AI Automation</span><span class="tag">HubSpot</span>
@@ -481,15 +467,6 @@ footer { background: #120530; padding: 2.5rem 3rem; display: flex; align-items: 
         <div>
           <div class="case-section-label">What We Built</div>
           <p class="case-text">A complete outreach and relationship management system covering 100+ contacts across both the VC side and business/customer relations. Tracks pipeline stage, follow-up cadence, and relationship history — structured to run in 5 hours per week after handoff. We also built an AI-assisted pitch refinement model to sharpen deal materials and improve close rates.</p>
-        </div>
-        <div>
-          <div class="case-outcomes-label">Results</div>
-          <ul class="outcome-list">
-            <li>Built full outreach infrastructure where none existed</li>
-            <li>100+ VC and business contacts organized in one system</li>
-            <li>Designed for 5-hour/week maintenance after handoff</li>
-            <li>AI pitch model integrated to support deal refinement</li>
-          </ul>
         </div>
         <div class="case-tags">
           <span class="tag">Dashboard</span><span class="tag">CRM Design</span>
