@@ -11,11 +11,11 @@
   --purple-deep: #2D0A5E; --purple-mid: #4B0E9E; --purple-soft: #3D1278;
   --gold: #C9A84C; --gold-light: #E8C97A; --gold-dim: rgba(201,168,76,0.12);
   --white: #FFFFFF; --off-white: #FAF8F4; --off-white2: #F4F1EC;
-  --text-dark: #1A0A35; --text-muted: #8B7BAA; --text-body: #3D2B6B;
+  --text-dark: #1A0A35; --text-muted: #6B5A8A; --text-body: #3D2B6B;
 }
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { font-family: 'Jost', sans-serif; background: var(--off-white); color: var(--text-dark); overflow-x: hidden; font-size: 18px; }
+body { font-family: 'Jost', sans-serif; font-size: 17px; background: var(--off-white); color: var(--text-dark); overflow-x: hidden; }
 
 /* NAV */
 nav {
@@ -26,182 +26,183 @@ nav {
   border-bottom: 1px solid rgba(201,168,76,0.12);
 }
 .nav-logo { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; }
-.nav-logo-name { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; font-weight: 600; color: var(--white); letter-spacing: 0.04em; }
-.nav-logo-tag { font-size: 0.6rem; font-weight: 300; color: var(--gold); letter-spacing: 0.18em; text-transform: uppercase; }
+.nav-logo-name { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-weight: 600; color: var(--white); letter-spacing: 0.04em; }
+.nav-logo-tag { font-size: 0.65rem; font-weight: 300; color: var(--gold); letter-spacing: 0.18em; text-transform: uppercase; }
 .nav-links { display: flex; align-items: center; gap: 2.2rem; list-style: none; }
-.nav-links a { color: rgba(255,255,255,0.82); text-decoration: none; font-size: 0.82rem; letter-spacing: 0.06em; transition: color 0.2s; }
+.nav-links a { color: rgba(255,255,255,0.82); text-decoration: none; font-size: 0.9rem; letter-spacing: 0.06em; transition: color 0.2s; }
 .nav-links a:hover, .nav-links a.active { color: var(--gold-light); }
-.nav-cta a { background: transparent; border: 1px solid var(--gold); color: var(--gold) !important; padding: 0.5rem 1.3rem; border-radius: 2px; font-size: 0.78rem !important; letter-spacing: 0.1em !important; transition: background 0.2s, color 0.2s !important; }
+.nav-cta a { background: transparent; border: 1px solid var(--gold); color: var(--gold) !important; padding: 0.5rem 1.3rem; border-radius: 2px; font-size: 0.85rem !important; letter-spacing: 0.1em !important; transition: background 0.2s, color 0.2s !important; }
 .nav-cta a:hover { background: var(--gold); color: var(--purple-deep) !important; }
 
 /* HERO */
 .page-hero {
-  padding: 10rem 3rem 6rem;
+  padding: 9rem 3rem 5rem;
   background: linear-gradient(155deg, #1A0640 0%, #2D0A5E 50%, #3D1278 100%);
   text-align: center; position: relative;
 }
 .page-hero::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(201,168,76,0.3), transparent); }
-.hero-inner { max-width: 680px; margin: 0 auto; }
-.page-eyebrow { font-size: 0.75rem; letter-spacing: 0.22em; color: var(--gold); text-transform: uppercase; margin-bottom: 1.5rem; }
-.page-headline { font-family: 'Cormorant Garamond', serif; font-size: clamp(3rem, 5vw, 4.5rem); font-weight: 300; color: var(--white); line-height: 1.1; margin-bottom: 1.5rem; }
-.page-subhead { font-size: 1.15rem; color: rgba(255,255,255,0.65); line-height: 1.8; }
+.hero-inner { max-width: 700px; margin: 0 auto; }
+.page-eyebrow { font-size: 0.8rem; letter-spacing: 0.22em; color: var(--gold); text-transform: uppercase; margin-bottom: 1.2rem; }
+.page-headline { font-family: 'Cormorant Garamond', serif; font-size: clamp(3rem, 5vw, 4.5rem); font-weight: 300; color: var(--white); line-height: 1.1; margin-bottom: 1.2rem; }
+.page-subhead { font-size: 1.15rem; color: rgba(255,255,255,0.7); line-height: 1.75; }
 
 /* FILTER NAV */
 .filter-nav {
   position: sticky; top: 72px; z-index: 90;
-  background: var(--white); border-bottom: 1px solid rgba(201,168,76,0.15);
+  background: var(--white); border-bottom: 1px solid rgba(201,168,76,0.2);
   padding: 0 3rem; display: flex; gap: 0; overflow-x: auto;
 }
 .filter-nav a {
-  display: block; padding: 1.1rem 1.6rem;
-  font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase;
+  display: block; padding: 1rem 1.6rem;
+  font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase;
   color: var(--text-muted); text-decoration: none; white-space: nowrap;
   border-bottom: 2px solid transparent; transition: color 0.2s, border-color 0.2s;
 }
 .filter-nav a:hover, .filter-nav a.active { color: var(--gold); border-bottom-color: var(--gold); }
 
-/* SECTION HEADERS */
-.work-section { padding: 5rem 3rem; }
+/* SECTIONS */
+.work-section { padding: 4rem 3rem; }
 .work-section:nth-child(even) { background: var(--white); }
 .work-section:nth-child(odd) { background: var(--off-white2); }
-.section-inner { max-width: 1100px; margin: 0 auto; }
-.section-label { font-size: 0.78rem; letter-spacing: 0.22em; color: var(--gold); text-transform: uppercase; margin-bottom: 0.8rem; }
-.section-headline { font-family: 'Cormorant Garamond', serif; font-size: 2.4rem; font-weight: 400; color: var(--text-dark); margin-bottom: 3rem; padding-bottom: 1.5rem; border-bottom: 1px solid rgba(201,168,76,0.15); }
+.section-inner { max-width: 1200px; margin: 0 auto; }
+.section-label { font-size: 0.8rem; letter-spacing: 0.2em; color: var(--gold); text-transform: uppercase; margin-bottom: 0.5rem; }
+.section-headline { font-family: 'Cormorant Garamond', serif; font-size: 2.4rem; font-weight: 400; color: var(--text-dark); margin-bottom: 2.5rem; padding-bottom: 1.2rem; border-bottom: 1px solid rgba(201,168,76,0.2); }
 
 /* =============================================
-   VERTICAL CASE CARD — photo on top, text below
+   CASE CARD — two-column, alternating photo/text
    ============================================= */
 .case-card {
-  border: 1px solid rgba(201,168,76,0.15); border-radius: 3px;
-  overflow: hidden; margin-bottom: 2.5rem; background: var(--white);
-  display: flex; flex-direction: column;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid rgba(201,168,76,0.18);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 2rem;
+  background: var(--white);
+  min-height: 500px;
 }
+/* .flip: text left, photo right */
+.case-card.flip .case-photo-col { order: 2; }
+.case-card.flip .case-body-col  { order: 1; }
 
-/* Photo sits at the top, full-width, no overlay, full opacity */
-.case-photo-wrap {
-  width: 100%; height: 300px; overflow: hidden; flex-shrink: 0;
+.case-photo-col {
+  position: relative; overflow: hidden;
   background: linear-gradient(145deg, #2D0A5E, #1A0640);
-  position: relative;
 }
-.case-photo-wrap img {
-  width: 100%; height: 100%; object-fit: cover; object-position: top;
-  display: block; opacity: 1;
+.case-photo-col img {
+  width: 100%; height: 100%;
+  object-fit: cover; object-position: top;
+  display: block;
 }
 
-/* No-photo variant: decorative purple block with icon + labels */
-.case-photo-wrap.no-photo {
-  display: flex; flex-direction: column;
-  align-items: flex-start; justify-content: flex-end;
-  padding: 2.5rem;
+.case-body-col {
+  padding: 2.5rem 2.8rem;
+  display: flex; flex-direction: column; gap: 1.4rem;
+  justify-content: center;
 }
-.case-photo-wrap.no-photo::before {
-  content: ''; position: absolute; inset: 0;
-  background: radial-gradient(ellipse at 30% 70%, rgba(201,168,76,0.08) 0%, transparent 60%);
-  pointer-events: none;
-}
-.no-photo-icon {
-  width: 56px; height: 56px; border: 1px solid rgba(201,168,76,0.3);
-  border-radius: 3px; display: flex; align-items: center; justify-content: center;
-  margin-bottom: 1.5rem; position: relative; z-index: 1;
-}
-.no-photo-icon svg { width: 28px; height: 28px; }
-.no-photo-category { font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.5rem; position: relative; z-index: 1; }
-.no-photo-client { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; font-weight: 300; color: var(--white); line-height: 1.2; position: relative; z-index: 1; }
 
-/* Metric strip — sits between photo and body */
-.case-metrics-strip {
-  display: flex; gap: 0; border-bottom: 1px solid rgba(201,168,76,0.12);
-  background: var(--off-white2);
+.case-eyebrow { font-size: 0.8rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+.case-title { font-family: 'Cormorant Garamond', serif; font-size: 1.9rem; font-weight: 400; color: var(--text-dark); line-height: 1.25; }
+
+.case-metrics {
+  display: flex; gap: 2rem; flex-wrap: wrap;
+  padding: 1.2rem 0;
+  border-top: 1px solid rgba(201,168,76,0.15);
+  border-bottom: 1px solid rgba(201,168,76,0.15);
 }
-.metric-item {
-  flex: 1; padding: 1.2rem 1.5rem; border-right: 1px solid rgba(201,168,76,0.12);
-  text-align: center;
-}
-.metric-item:last-child { border-right: none; }
 .metric-num { font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 300; color: var(--purple-mid); line-height: 1; }
-.metric-label { font-size: 0.78rem; letter-spacing: 0.08em; color: var(--text-muted); margin-top: 0.3rem; }
+.metric-label { font-size: 0.78rem; color: var(--text-muted); margin-top: 0.25rem; }
 
-/* Content body */
-.case-body {
-  padding: 2.5rem 3rem; display: flex; flex-direction: column; gap: 1.5rem;
-}
-.case-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
-.tag { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); background: var(--off-white2); border: 1px solid rgba(201,168,76,0.12); padding: 0.35rem 0.8rem; border-radius: 2px; }
-.case-title { font-family: 'Cormorant Garamond', serif; font-size: 1.75rem; font-weight: 400; color: var(--text-dark); }
-.case-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
-.case-col-label { font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.5rem; }
-.case-col-text { font-size: 1rem; color: var(--text-body); line-height: 1.8; }
-.case-outcomes-label { font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.6rem; }
+.case-section-label { font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.35rem; }
+.case-text { font-size: 1rem; color: var(--text-body); line-height: 1.8; }
+
+.case-outcomes-label { font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.4rem; }
 .outcome-list { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
-.outcome-list li { font-size: 0.97rem; color: var(--text-body); padding-left: 1.2rem; position: relative; }
+.outcome-list li { font-size: 1rem; color: var(--text-body); padding-left: 1.2rem; position: relative; line-height: 1.65; }
 .outcome-list li::before { content: '—'; position: absolute; left: 0; color: var(--gold); }
+
+.case-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; padding-top: 0.4rem; }
+.tag { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); background: var(--off-white2); border: 1px solid rgba(201,168,76,0.15); padding: 0.3rem 0.75rem; border-radius: 2px; }
 
 /* =============================================
    SIMPLE CARD — for smaller projects
    ============================================= */
 .case-card-simple {
-  border: 1px solid rgba(201,168,76,0.15); border-radius: 3px;
-  background: var(--white); margin-bottom: 1.5rem; overflow: hidden;
-  display: flex; flex-direction: column;
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  border: 1px solid rgba(201,168,76,0.18);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  background: var(--white);
+  min-height: 340px;
 }
-.case-card-simple-photo {
-  width: 100%; height: 240px; object-fit: cover; object-position: top;
-  display: block; border-bottom: 1px solid rgba(201,168,76,0.1);
+.case-card-simple.flip .simple-photo-col { order: 2; }
+.case-card-simple.flip .simple-body-col  { order: 1; }
+
+.simple-photo-col {
+  position: relative; overflow: hidden;
+  background: linear-gradient(145deg, #2D0A5E, #1A0640);
 }
-.case-card-simple-body {
-  padding: 2.5rem;
-  display: grid; grid-template-columns: 1fr 2fr; gap: 2.5rem; align-items: start;
+.simple-photo-col img {
+  width: 100%; height: 100%;
+  object-fit: cover; object-position: top; display: block;
 }
-.simple-left { }
-.simple-category { font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.5rem; }
-.simple-client { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 400; color: var(--text-dark); margin-bottom: 1rem; }
-.simple-metrics { display: flex; flex-direction: column; gap: 0.8rem; }
+.simple-body-col {
+  padding: 2.2rem 2.5rem;
+  display: flex; flex-direction: column; gap: 1rem; justify-content: center;
+}
+.simple-eyebrow { font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+.simple-client { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; font-weight: 400; color: var(--text-dark); }
+.simple-metrics { display: flex; gap: 1.8rem; flex-wrap: wrap; }
 .simple-metric-num { font-family: 'Cormorant Garamond', serif; font-size: 1.9rem; color: var(--purple-mid); line-height: 1; }
-.simple-metric-label { font-size: 0.78rem; color: var(--text-muted); letter-spacing: 0.06em; }
-.simple-right { }
-.simple-title { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; color: var(--text-dark); margin-bottom: 0.8rem; }
-.simple-desc { font-size: 1rem; color: var(--text-body); line-height: 1.8; margin-bottom: 1rem; }
+.simple-metric-label { font-size: 0.78rem; color: var(--text-muted); margin-top: 0.2rem; }
+.simple-title { font-family: 'Cormorant Garamond', serif; font-size: 1.45rem; color: var(--text-dark); }
+.simple-desc { font-size: 1rem; color: var(--text-body); line-height: 1.8; }
 .simple-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 
 /* THREE-UP GRID for websites */
 .sites-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
-.site-card { border: 1px solid rgba(201,168,76,0.15); border-radius: 3px; overflow: hidden; background: var(--white); }
-.site-visual { height: 200px; overflow: hidden; position: relative; }
+.site-card { border: 1px solid rgba(201,168,76,0.18); border-radius: 4px; overflow: hidden; background: var(--white); }
+.site-visual { height: 210px; overflow: hidden; }
 .site-visual img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
-.site-visual-placeholder { height: 200px; display: flex; align-items: center; justify-content: center; }
+.site-visual-placeholder { height: 210px; display: flex; align-items: center; justify-content: center; }
 .site-visual-therapy { background: linear-gradient(145deg, #2a1a3a, #1a0d2b); }
 .site-visual-label { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; color: rgba(255,255,255,0.7); font-style: italic; }
-.site-body { padding: 1.8rem; }
+.site-body { padding: 1.6rem 2rem; }
 .site-category { font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.4rem; }
-.site-name { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; color: var(--text-dark); margin-bottom: 0.5rem; }
-.site-desc { font-size: 0.95rem; color: var(--text-body); line-height: 1.75; margin-bottom: 1rem; }
+.site-name { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; color: var(--text-dark); margin-bottom: 0.5rem; }
+.site-desc { font-size: 0.97rem; color: var(--text-body); line-height: 1.75; margin-bottom: 1rem; }
 .site-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 
 /* CTA */
-.cta-band { background: linear-gradient(165deg, #2D0A5E 0%, #200850 100%); padding: 5rem 3rem; text-align: center; }
+.cta-band { background: linear-gradient(165deg, #2D0A5E 0%, #200850 100%); padding: 4.5rem 3rem; text-align: center; }
 .cta-band h2 { font-family: 'Cormorant Garamond', serif; font-size: 2.6rem; font-weight: 300; color: var(--white); margin-bottom: 1rem; }
-.cta-band p { font-size: 1.05rem; color: rgba(255,255,255,0.65); line-height: 1.8; max-width: 520px; margin: 0 auto 2rem; }
-.btn-gold { background: var(--gold); color: var(--purple-deep); padding: 0.9rem 2.2rem; text-decoration: none; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; border-radius: 2px; display: inline-block; transition: background 0.2s; }
+.cta-band p { font-size: 1.05rem; color: rgba(255,255,255,0.7); line-height: 1.8; max-width: 520px; margin: 0 auto 2rem; }
+.btn-gold { background: var(--gold); color: var(--purple-deep); padding: 0.9rem 2.4rem; text-decoration: none; font-size: 0.9rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; border-radius: 2px; display: inline-block; transition: background 0.2s; }
 .btn-gold:hover { background: var(--gold-light); }
 
 footer { background: #120530; padding: 2.5rem 3rem; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid rgba(201,168,76,0.1); }
 .footer-name { font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: rgba(255,255,255,0.7); }
-.footer-copy { font-size: 0.72rem; color: rgba(255,255,255,0.3); }
-.footer-tagline { font-size: 0.72rem; color: rgba(255,255,255,0.3); font-style: italic; }
+.footer-copy { font-size: 0.78rem; color: rgba(255,255,255,0.3); }
+.footer-tagline { font-size: 0.78rem; color: rgba(255,255,255,0.3); font-style: italic; }
 
-.fade-up { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.fade-up { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
 .fade-up.visible { opacity: 1; transform: translateY(0); }
 
 @media (max-width: 900px) {
-  nav { padding: 0 1.5rem; } .nav-links { gap: 1.2rem; }
+  nav { padding: 0 1.5rem; } .nav-links { gap: 1rem; }
   .page-hero, .work-section, .cta-band { padding-left: 1.5rem; padding-right: 1.5rem; }
   .filter-nav { padding: 0 1rem; }
-  .case-photo-wrap { height: 220px; }
-  .case-cols { grid-template-columns: 1fr; }
-  .case-body { padding: 1.8rem; }
-  .case-metrics-strip { flex-wrap: wrap; }
-  .metric-item { flex: 1 1 33%; }
-  .case-card-simple-body { grid-template-columns: 1fr; gap: 1.5rem; }
+  .case-card, .case-card-simple { grid-template-columns: 1fr; min-height: auto; }
+  .case-card .case-photo-col,
+  .case-card.flip .case-photo-col { order: 0 !important; height: 260px; }
+  .case-card .case-body-col,
+  .case-card.flip .case-body-col { order: 1 !important; }
+  .case-card-simple .simple-photo-col,
+  .case-card-simple.flip .simple-photo-col { order: 0 !important; height: 220px; }
+  .case-card-simple .simple-body-col,
+  .case-card-simple.flip .simple-body-col { order: 1 !important; }
   .sites-grid { grid-template-columns: 1fr; }
   footer { flex-direction: column; gap: 1rem; text-align: center; }
 }
@@ -267,104 +268,94 @@ footer { background: #120530; padding: 2.5rem 3rem; display: flex; align-items: 
     <div class="section-label">AI & Custom Builds</div>
     <h2 class="section-headline fade-up">Purpose-built tools that actually get used.</h2>
 
-    <!-- ROBIN -->
+    <!-- ROBIN — photo left, text right -->
     <div class="case-card fade-up">
-      <div class="case-photo-wrap">
+      <div class="case-photo-col">
         <img src="images/robin-screenshot.png" alt="Robin AI Q&A tool in action">
       </div>
-      <div class="case-metrics-strip">
-        <div class="metric-item">
-          <div class="metric-num">98%</div>
-          <div class="metric-label">accuracy rate, unedited</div>
-        </div>
-        <div class="metric-item">
-          <div class="metric-num">&lt;2 min</div>
-          <div class="metric-label">avg. answer time</div>
-        </div>
-        <div class="metric-item">
-          <div class="metric-num">150+</div>
-          <div class="metric-label">attendees per session</div>
-        </div>
-      </div>
-      <div class="case-body">
-        <div class="case-tags">
-          <span class="tag">Chrome Extension</span>
-          <span class="tag">Manifest V3</span>
-          <span class="tag">Google Sheets KB</span>
-          <span class="tag">Claude AI</span>
-          <span class="tag">EdTech</span>
-        </div>
-        <h3 class="case-title">Robin — Live Q&A AI assistant for large-scale virtual events</h3>
-        <div class="case-cols">
+      <div class="case-body-col">
+        <div class="case-eyebrow">Chrome Extension / AI Tool</div>
+        <h3 class="case-title">Robin — Live Q&A AI for large-scale virtual events</h3>
+        <div class="case-metrics">
           <div>
-            <div class="case-col-label">The Challenge</div>
-            <p class="case-col-text">An edtech client runs live virtual events for 150+ parents at a time. Fielding real-time questions accurately, at that volume, was eating hours of staff time per session — and responses weren't consistent.</p>
+            <div class="metric-num">98%</div>
+            <div class="metric-label">accuracy, unedited</div>
           </div>
           <div>
-            <div class="case-col-label">What We Built</div>
-            <p class="case-col-text">Robin is a custom Chrome extension (Manifest V3) backed by a curated Google Sheets knowledge base. During live Goldcast sessions, it surfaces AI-drafted answers to incoming parent questions in real time — ready to review and send in seconds. V2 uses Claude-drafted answers with a continuously refined knowledge base, reducing prep time and improving consistency per session.</p>
+            <div class="metric-num">&lt;2 min</div>
+            <div class="metric-label">avg. answer time</div>
           </div>
+          <div>
+            <div class="metric-num">150+</div>
+            <div class="metric-label">attendees/session</div>
+          </div>
+        </div>
+        <div>
+          <div class="case-section-label">The Challenge</div>
+          <p class="case-text">An edtech client runs live virtual events for 150+ parents at a time. Fielding real-time questions accurately, at that volume, was eating hours of staff time per session — and responses weren't consistent.</p>
+        </div>
+        <div>
+          <div class="case-section-label">What We Built</div>
+          <p class="case-text">Robin is a custom Chrome extension (Manifest V3) backed by a curated Google Sheets knowledge base. It surfaces AI-drafted answers to incoming questions in real time during live sessions — ready to review and send in seconds.</p>
         </div>
         <div>
           <div class="case-outcomes-label">Results</div>
           <ul class="outcome-list">
             <li>98% of questions answered correctly and sent unedited</li>
-            <li>Average answer time under 2 minutes per question</li>
-            <li>Live in the Chrome Web Store; approved for private distribution</li>
-            <li>Scaled to handle 150+ attendee sessions without additional staff</li>
+            <li>Average answer time under 2 minutes</li>
+            <li>Live in the Chrome Web Store for private distribution</li>
+            <li>Scaled to 150+ attendee sessions without extra staff</li>
           </ul>
+        </div>
+        <div class="case-tags">
+          <span class="tag">Chrome Extension</span><span class="tag">Manifest V3</span>
+          <span class="tag">Google Sheets</span><span class="tag">Claude AI</span><span class="tag">EdTech</span>
         </div>
       </div>
     </div>
 
-    <!-- AI SKILLS SUITE -->
-    <div class="case-card fade-up">
-      <div class="case-photo-wrap">
-        <img src="images/adoption-tracker.png" alt="AI Skills adoption tracker dashboard">
+    <!-- AI SKILLS SUITE — text left, photo right -->
+    <div class="case-card flip fade-up">
+      <div class="case-photo-col">
+        <img src="images/adoption-tracker.png" alt="AI Skills adoption tracker">
       </div>
-      <div class="case-metrics-strip">
-        <div class="metric-item">
-          <div class="metric-num">17 / 19</div>
-          <div class="metric-label">reps using AI tools</div>
-        </div>
-        <div class="metric-item">
-          <div class="metric-num">+37%</div>
-          <div class="metric-label">completed meetings/week</div>
-        </div>
-        <div class="metric-item">
-          <div class="metric-num">+26%</div>
-          <div class="metric-label">year-over-year applications</div>
-        </div>
-      </div>
-      <div class="case-body">
-        <div class="case-tags">
-          <span class="tag">AI Automation</span>
-          <span class="tag">HubSpot</span>
-          <span class="tag">Google Sheets</span>
-          <span class="tag">Gmail</span>
-          <span class="tag">Workflow Design</span>
-          <span class="tag">Training</span>
-        </div>
-        <h3 class="case-title">End-to-end AI toolkit and adoption program for a 23-person admissions team</h3>
-        <div class="case-cols">
+      <div class="case-body-col">
+        <div class="case-eyebrow">AI Workflow Suite / EdTech Client</div>
+        <h3 class="case-title">End-to-end AI toolkit for a 23-person admissions team</h3>
+        <div class="case-metrics">
           <div>
-            <div class="case-col-label">The Challenge</div>
-            <p class="case-col-text">A fast-growing edtech company needed its admissions team to move faster — more outreach, better follow-up, more consistent messaging — without adding headcount. Reps were spending hours on manual tasks that could be systematized, but had no AI tools, no frameworks, and no adoption plan.</p>
+            <div class="metric-num">17/19</div>
+            <div class="metric-label">reps using AI tools</div>
           </div>
           <div>
-            <div class="case-col-label">What We Built</div>
-            <p class="case-col-text">A suite of AI-powered Skills covering the full admissions workflow: personalized email voice profiles, pre-event outreach drafts, meeting confirmations, and daily call prep sheets. Paired with the Outreach Relay — a Google Sheets pipeline converting AI drafts into Gmail drafts for rep review — and a full training program including the CRIT framework, multi-session onboarding, and an automated adoption tracking tool to monitor usage across the team.</p>
+            <div class="metric-num">+37%</div>
+            <div class="metric-label">meetings/week</div>
           </div>
+          <div>
+            <div class="metric-num">+26%</div>
+            <div class="metric-label">YoY applications</div>
+          </div>
+        </div>
+        <div>
+          <div class="case-section-label">The Challenge</div>
+          <p class="case-text">A fast-growing edtech company needed its admissions team to move faster — more outreach, better follow-up, more consistent messaging — without adding headcount.</p>
+        </div>
+        <div>
+          <div class="case-section-label">What We Built</div>
+          <p class="case-text">A suite of AI Skills covering the full admissions workflow: email voice profiles, outreach drafts, meeting reminders, and daily call prep. Paired with the Outreach Relay — a Sheets-to-Gmail pipeline — plus a full training program, the CRIT framework, and an automated adoption tracking tool.</p>
         </div>
         <div>
           <div class="case-outcomes-label">Results</div>
           <ul class="outcome-list">
-            <li>17 of 19 reps using at least one AI tool within weeks of launch</li>
-            <li>37% more completed meetings per week in the period after go-live</li>
-            <li>26% increase in applications year-over-year in the same post-launch window</li>
-            <li>Outreach Relay processing batches of 500+ emails per day across the team</li>
-            <li>Authored the CRIT framework (Context, Role, Interview, Task) used across the team</li>
+            <li>17 of 19 reps using AI tools within weeks of launch</li>
+            <li>37% more completed meetings per week after go-live</li>
+            <li>26% year-over-year increase in applications</li>
+            <li>500+ emails/day processed through the Outreach Relay</li>
           </ul>
+        </div>
+        <div class="case-tags">
+          <span class="tag">AI Automation</span><span class="tag">HubSpot</span>
+          <span class="tag">Google Sheets</span><span class="tag">Gmail</span><span class="tag">Training</span>
         </div>
       </div>
     </div>
@@ -380,64 +371,56 @@ footer { background: #120530; padding: 2.5rem 3rem; display: flex; align-items: 
     <div class="section-label">Automations & Workflows</div>
     <h2 class="section-headline fade-up">Time back is the deliverable.</h2>
 
-    <!-- BBTO Automations -->
+    <!-- BBTO — photo left, text right -->
     <div class="case-card-simple fade-up">
-      <img class="case-card-simple-photo" src="images/bbto-automation.png" alt="BBTO sales automation running">
-      <div class="case-card-simple-body">
-        <div class="simple-left">
-          <div class="simple-category">F&B / Operations</div>
-          <div class="simple-client">Big Bear Takeout</div>
-          <div class="simple-metrics">
-            <div>
-              <div class="simple-metric-num">3 hrs → 10 min</div>
-              <div class="simple-metric-label">weekly reporting time</div>
-            </div>
-            <div>
-              <div class="simple-metric-num">+15%</div>
-              <div class="simple-metric-label">revenue after site launch</div>
-            </div>
+      <div class="simple-photo-col">
+        <img src="images/bbto-automation.png" alt="BBTO sales automation">
+      </div>
+      <div class="simple-body-col">
+        <div class="simple-eyebrow">F&B / Operations</div>
+        <div class="simple-client">Big Bear Takeout</div>
+        <div class="simple-metrics">
+          <div>
+            <div class="simple-metric-num">3 hrs → 10 min</div>
+            <div class="simple-metric-label">weekly reporting time</div>
+          </div>
+          <div>
+            <div class="simple-metric-num">+15%</div>
+            <div class="simple-metric-label">revenue after launch</div>
           </div>
         </div>
-        <div class="simple-right">
-          <h3 class="simple-title">Sales reporting and vendor payments, fully automated</h3>
-          <p class="simple-desc">Running a food business means weekly sales reporting and vendor payments — both critical, both repetitive. We automated the full workflow: daily sales data pulls into a report by owner, complete with exclusions and routing logic. Vendor payment runs follow automatically on schedule. What took 3+ hours each week now runs in under 10 minutes, start to finish — with more accuracy and no manual assembly required.</p>
-          <div class="simple-tags">
-            <span class="tag">Automation</span>
-            <span class="tag">Reporting</span>
-            <span class="tag">Vendor Payments</span>
-            <span class="tag">F&B Operations</span>
-          </div>
+        <h3 class="simple-title">Sales reporting and vendor payments, fully automated</h3>
+        <p class="simple-desc">Running a food business means weekly sales reporting and vendor payments — both critical, both repetitive. We automated the full workflow: daily sales data pulls into a report by owner, complete with exclusions and routing logic. Vendor payment runs follow on schedule. What took 3+ hours each week now runs in under 10 minutes, start to finish.</p>
+        <div class="simple-tags">
+          <span class="tag">Automation</span><span class="tag">Reporting</span>
+          <span class="tag">Vendor Payments</span><span class="tag">F&B Ops</span>
         </div>
       </div>
     </div>
 
-    <!-- HubSpot Speed-to-Lead -->
-    <div class="case-card-simple fade-up">
-      <img class="case-card-simple-photo" src="images/speed-to-lead.png" alt="HubSpot speed-to-lead cadence workflow">
-      <div class="case-card-simple-body">
-        <div class="simple-left">
-          <div class="simple-category">EdTech / Sales Ops</div>
-          <div class="simple-client">Speed-to-Lead<br>Pilot System</div>
-          <div class="simple-metrics">
-            <div>
-              <div class="simple-metric-num">80+</div>
-              <div class="simple-metric-label">campus sequences built</div>
-            </div>
-            <div>
-              <div class="simple-metric-num">3 phases</div>
-              <div class="simple-metric-label">call + email cadence</div>
-            </div>
+    <!-- Speed-to-Lead — text left, photo right -->
+    <div class="case-card-simple flip fade-up">
+      <div class="simple-photo-col">
+        <img src="images/speed-to-lead.png" alt="HubSpot speed-to-lead cadence">
+      </div>
+      <div class="simple-body-col">
+        <div class="simple-eyebrow">EdTech / Sales Ops</div>
+        <div class="simple-client">Speed-to-Lead Pilot</div>
+        <div class="simple-metrics">
+          <div>
+            <div class="simple-metric-num">80+</div>
+            <div class="simple-metric-label">campus sequences built</div>
+          </div>
+          <div>
+            <div class="simple-metric-num">3 phases</div>
+            <div class="simple-metric-label">call + email cadence</div>
           </div>
         </div>
-        <div class="simple-right">
-          <h3 class="simple-title">Automated lead response system across 80+ locations</h3>
-          <p class="simple-desc">We designed and built a 3-phase HubSpot cadence to test a 5-minute response target for new form leads across an edtech company's 80+ campus locations. The system included a custom code action reading call outcomes directly from call records, a coverage calendar ensuring every weekday and weekend had a designated rep, and a pilot analysis framework built to measure results neutrally — from both sides of the speed-to-lead hypothesis.</p>
-          <div class="simple-tags">
-            <span class="tag">HubSpot</span>
-            <span class="tag">Lead Cadence</span>
-            <span class="tag">Custom Code</span>
-            <span class="tag">Multi-Location</span>
-          </div>
+        <h3 class="simple-title">Automated lead response system across 80+ locations</h3>
+        <p class="simple-desc">We designed and built a 3-phase HubSpot cadence to test a 5-minute response target for new form leads across 80+ campus locations. Included a custom code action reading call outcomes directly from call records, a coverage calendar ensuring every weekday and weekend had a designated rep, and a pilot analysis framework to measure results from both sides of the speed-to-lead hypothesis.</p>
+        <div class="simple-tags">
+          <span class="tag">HubSpot</span><span class="tag">Lead Cadence</span>
+          <span class="tag">Custom Code</span><span class="tag">Multi-Location</span>
         </div>
       </div>
     </div>
@@ -453,52 +436,48 @@ footer { background: #120530; padding: 2.5rem 3rem; display: flex; align-items: 
     <div class="section-label">Dashboards & Internal Systems</div>
     <h2 class="section-headline fade-up">Clarity where there was none.</h2>
 
-    <!-- HALION -->
+    <!-- HALION — photo left, text right -->
     <div class="case-card fade-up">
-      <div class="case-photo-wrap">
+      <div class="case-photo-col">
         <img src="images/halion-dashboard.png" alt="Halion Command Center dashboard">
       </div>
-      <div class="case-metrics-strip">
-        <div class="metric-item">
-          <div class="metric-num">100+</div>
-          <div class="metric-label">contacts managed</div>
-        </div>
-        <div class="metric-item">
-          <div class="metric-num">5 hrs/wk</div>
-          <div class="metric-label">to run the system</div>
-        </div>
-        <div class="metric-item">
-          <div class="metric-num">0 → live</div>
-          <div class="metric-label">built from scratch</div>
-        </div>
-      </div>
-      <div class="case-body">
-        <div class="case-tags">
-          <span class="tag">Dashboard</span>
-          <span class="tag">CRM Design</span>
-          <span class="tag">AI Pitch Refinement</span>
-          <span class="tag">Venture Capital</span>
-          <span class="tag">Sales Ops</span>
-        </div>
+      <div class="case-body-col">
+        <div class="case-eyebrow">Venture Capital / Sales Ops</div>
         <h3 class="case-title">Outreach and pipeline system built from zero for a VC firm</h3>
-        <div class="case-cols">
+        <div class="case-metrics">
           <div>
-            <div class="case-col-label">The Challenge</div>
-            <p class="case-col-text">Halion had no existing system for managing investor outreach and business development relationships — no tracking, no pipeline visibility, no process. We were brought in to build it from scratch and run it.</p>
+            <div class="metric-num">100+</div>
+            <div class="metric-label">contacts managed</div>
           </div>
           <div>
-            <div class="case-col-label">What We Built</div>
-            <p class="case-col-text">A complete outreach and relationship management system covering 100+ contacts across both the VC side and business/customer relations. The system tracks pipeline stage, follow-up cadence, and relationship history — structured to run in 5 hours per week once handed off. We also built an AI-assisted pitch refinement model to help the team sharpen deal materials and improve close rates on active opportunities.</p>
+            <div class="metric-num">5 hrs/wk</div>
+            <div class="metric-label">to run the system</div>
           </div>
+          <div>
+            <div class="metric-num">0 → live</div>
+            <div class="metric-label">built from scratch</div>
+          </div>
+        </div>
+        <div>
+          <div class="case-section-label">The Challenge</div>
+          <p class="case-text">Halion had no existing system for managing investor outreach and business development relationships — no tracking, no pipeline visibility, no process. We were brought in to build it from scratch and run it.</p>
+        </div>
+        <div>
+          <div class="case-section-label">What We Built</div>
+          <p class="case-text">A complete outreach and relationship management system covering 100+ contacts across both the VC side and business/customer relations. Tracks pipeline stage, follow-up cadence, and relationship history — structured to run in 5 hours per week after handoff. We also built an AI-assisted pitch refinement model to sharpen deal materials and improve close rates.</p>
         </div>
         <div>
           <div class="case-outcomes-label">Results</div>
           <ul class="outcome-list">
-            <li>Built a full outreach infrastructure where none existed before</li>
-            <li>100+ VC and business contacts organized and tracked in one system</li>
-            <li>System designed for 5-hour/week maintenance after handoff</li>
-            <li>AI pitch model integrated to support deal refinement and close</li>
+            <li>Built full outreach infrastructure where none existed</li>
+            <li>100+ VC and business contacts organized in one system</li>
+            <li>Designed for 5-hour/week maintenance after handoff</li>
+            <li>AI pitch model integrated to support deal refinement</li>
           </ul>
+        </div>
+        <div class="case-tags">
+          <span class="tag">Dashboard</span><span class="tag">CRM Design</span>
+          <span class="tag">AI Pitch Refinement</span><span class="tag">Venture Capital</span>
         </div>
       </div>
     </div>
@@ -522,11 +501,9 @@ footer { background: #120530; padding: 2.5rem 3rem; display: flex; align-items: 
         <div class="site-body">
           <div class="site-category">F&B / E-Commerce</div>
           <div class="site-name">Big Bear Takeout</div>
-          <p class="site-desc">Custom website for a Big Bear Lake food business. Designed to convert — online ordering integrated, brand identity expressed throughout. Paired with the operations automation suite we built for the same client. Resulted in a 15% increase in revenue post-launch.</p>
+          <p class="site-desc">Custom site for a Big Bear Lake food business — online ordering integrated, brand identity expressed throughout. Paired with the operations automation suite we built for the same client. 15% revenue increase post-launch.</p>
           <div class="site-tags">
-            <span class="tag">Custom Site</span>
-            <span class="tag">Online Ordering</span>
-            <span class="tag">Brand Identity</span>
+            <span class="tag">Custom Site</span><span class="tag">Online Ordering</span><span class="tag">Brand Identity</span>
           </div>
         </div>
       </div>
@@ -538,11 +515,9 @@ footer { background: #120530; padding: 2.5rem 3rem; display: flex; align-items: 
         <div class="site-body">
           <div class="site-category">Financial Services</div>
           <div class="site-name">Rambo Wealth Management</div>
-          <p class="site-desc">Professional website for a wealth management firm — designed to establish credibility, reflect the brand, and drive inbound inquiries. Client reported increased inbound contact after launch.</p>
+          <p class="site-desc">Professional website for a wealth management firm — built to establish credibility, reflect the brand, and drive inbound inquiries. Client reported increased inbound contact after launch.</p>
           <div class="site-tags">
-            <span class="tag">Custom Site</span>
-            <span class="tag">Financial Services</span>
-            <span class="tag">Lead Generation</span>
+            <span class="tag">Custom Site</span><span class="tag">Financial Services</span><span class="tag">Lead Gen</span>
           </div>
         </div>
       </div>
@@ -554,11 +529,9 @@ footer { background: #120530; padding: 2.5rem 3rem; display: flex; align-items: 
         <div class="site-body">
           <div class="site-category">Healthcare / Private Practice</div>
           <div class="site-name">Therapy Practice Website</div>
-          <p class="site-desc">Custom site for a licensed counseling private practice. Built to convert visitors to consultations — warm, professional, and easy to navigate. Client reported increased inbound inquiries following launch.</p>
+          <p class="site-desc">Custom site for a licensed counseling private practice — warm, professional, and built to convert visitors to consultations. Client reported increased inbound inquiries following launch.</p>
           <div class="site-tags">
-            <span class="tag">Custom Site</span>
-            <span class="tag">Healthcare</span>
-            <span class="tag">Booking Integration</span>
+            <span class="tag">Custom Site</span><span class="tag">Healthcare</span><span class="tag">Booking</span>
           </div>
         </div>
       </div>
